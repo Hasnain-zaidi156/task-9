@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout — Furnitur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text"
+            ><strong>Furnitur</strong><span>YOUR FUTURE INTERIOR</span></span
+          >
+        </a>
+        <form class="header-search" role="search">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            type="text"
+            placeholder="Search something"
+            aria-label="Search"
+          />
+        </form>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About Us</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a href="#" class="header-action-link" data-love>
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path
+                d="M12 21s-7.5-4.9-10-9.2C.4 8.3 2 4.5 5.7 4 8 3.7 10 5 12 7.3 14 5 16 3.7 18.3 4 22 4.5 23.6 8.3 22 11.8 19.5 16.1 12 21 12 21z"
+              />
+            </svg>
+            Love
+          </a>
+          <a href="cart.html" class="header-action-link">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path
+                d="M4 5h2l2.4 12.4a2 2 0 002 1.6h7.2a2 2 0 002-1.6L21 8H6"
+              />
+              <circle cx="10" cy="21" r="1" />
+              <circle cx="17" cy="21" r="1" />
+            </svg>
+            Cart
+            <span class="badge-count">3</span>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="page-title-block" id="checkout-title">
+      <h1>Customer Information</h1>
+      <p>Provide your required informations to complete the process</p>
+    </div>
+
+    <div class="container">
+      <div class="step-tracker">
+        <div class="step done">
+          <div class="step-icon">✓</div>
+          <h5>Cart</h5>
+          <p>Review all your products in the cart</p>
+        </div>
+        <div class="step" data-track-step="0">
+          <div class="step-icon">2</div>
+          <h5>Customer Information</h5>
+          <p>Add your name, phone number and address</p>
+        </div>
+        <div class="step" data-track-step="1">
+          <div class="step-icon">3</div>
+          <h5>Shipping &amp; Payment</h5>
+          <p>Choose your payment method and shipping course</p>
+        </div>
+        <div class="step" data-track-step="2">
+          <div class="step-icon">4</div>
+          <h5>Review</h5>
+          <p>Give all of your information before confirmation</p>
+        </div>
+      </div>
+
+      <!-- STEP 1: CUSTOMER INFORMATION -->
+      <div class="checkout-panel active">
+        <div class="cart-layout">
+          <div>
+            <h3
+              style="
+                font-family: var(--font-display);
+                font-size: 20px;
+                margin-bottom: 20px;
+              "
+            >
+              Your Information
+            </h3>
+            <form data-demo-form>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label>Your first name</label
+                  ><input type="text" placeholder="Your first name" />
+                </div>
+                <div class="form-field">
+                  <label>Your last name</label
+                  ><input type="text" placeholder="Your last name" />
+                </div>
+                <div class="form-field">
+                  <label>Your e-mail</label
+                  ><input type="email" placeholder="Your e-mail" />
+                </div>
+                <div class="form-field">
+                  <label>Phone number</label
+                  ><input type="tel" placeholder="Phone number" />
+                </div>
+                <div class="form-field">
+                  <label>Country</label
+                  ><input type="text" placeholder="Country" />
+                </div>
+                <div class="form-field">
+                  <label>City</label><input type="text" placeholder="City" />
+                </div>
+                <div class="form-field">
+                  <label>ZIP code</label
+                  ><input type="text" placeholder="ZIP Code" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label>Address details</label
+                ><textarea
+                  rows="3"
+                  placeholder="Write your address here..."
+                ></textarea>
+              </div>
+            </form>
+          </div>
+
+          <div class="summary-card">
+            <h3>Your Order</h3>
+            <div class="order-line">
+              <div class="thumb" data-icon="lamp"></div>
+              <div>
+                <strong>Mordern Black Standing Metal Light</strong
+                ><span>1 item</span>
+              </div>
+              <div class="price">$235.41</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="hanging"></div>
+              <div>
+                <strong>Mordern Black Hanging Light</strong><span>1 item</span>
+              </div>
+              <div class="price">$35.73</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="clock"></div>
+              <div>
+                <strong>Mordern Black Hanging Clock</strong><span>1 item</span>
+              </div>
+              <div class="price">$352.41</div>
+            </div>
+            <div class="summary-row" style="margin-top: 16px">
+              <span>Subtotal</span><span>$1,725.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span><span>$1,725.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Price</span><span>$1,725.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Discount 10%</span><span class="discount">-$125.00</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total Price</span><span>$1,600.00</span>
+            </div>
+            <button
+              class="btn btn-dark btn-block"
+              data-checkout-next
+              style="margin-top: 10px"
+            >
+              Proceed to Checkout
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2: SHIPPING & PAYMENT -->
+      <div class="checkout-panel">
+        <div class="cart-layout">
+          <div>
+            <h3
+              style="
+                font-family: var(--font-display);
+                font-size: 20px;
+                margin-bottom: 8px;
+              "
+            >
+              Shipping Service
+            </h3>
+            <p
+              style="
+                font-size: 13px;
+                color: var(--color-ink-soft);
+                margin-bottom: 20px;
+              "
+            >
+              Choose one best shipping service you need.
+            </p>
+
+            <div class="shipping-list">
+              <label class="shipping-option selected">
+                <div class="icon-box" data-icon="truck"></div>
+                <div class="grow">
+                  <strong>DHL Express</strong
+                  ><span>Estimated delivery Mar 20 – Aug 03</span>
+                </div>
+                <span class="free">Free shipping</span>
+                <input type="radio" name="shipping" checked hidden />
+              </label>
+              <label class="shipping-option">
+                <div class="icon-box" data-icon="truck"></div>
+                <div class="grow">
+                  <strong>FedEx</strong
+                  ><span>Estimated delivery Mar 20 – Aug 03</span>
+                </div>
+                <span class="price">$25.00</span>
+                <input type="radio" name="shipping" hidden />
+              </label>
+              <label class="shipping-option">
+                <div class="icon-box" data-icon="truck"></div>
+                <div class="grow">
+                  <strong>Express Expedition</strong
+                  ><span>Estimated delivery Mar 20 – Aug 03</span>
+                </div>
+                <span class="price">$35.00</span>
+                <input type="radio" name="shipping" hidden />
+              </label>
+              <label class="shipping-option">
+                <div class="icon-box" data-icon="truck"></div>
+                <div class="grow">
+                  <strong>JNE Express</strong
+                  ><span>Estimated delivery Mar 20 – Aug 03</span>
+                </div>
+                <span class="price">$20.00</span>
+                <input type="radio" name="shipping" hidden />
+              </label>
+              <label class="shipping-option">
+                <div class="icon-box" data-icon="truck"></div>
+                <div class="grow">
+                  <strong>POS Indonesia</strong
+                  ><span>Estimated delivery Mar 20 – Aug 03</span>
+                </div>
+                <span class="price">$30.00</span>
+                <input type="radio" name="shipping" hidden />
+              </label>
+            </div>
+
+            <h3
+              style="
+                font-family: var(--font-display);
+                font-size: 20px;
+                margin: 32px 0 8px;
+              "
+            >
+              Payment Method
+            </h3>
+            <p
+              style="
+                font-size: 13px;
+                color: var(--color-ink-soft);
+                margin-bottom: 20px;
+              "
+            >
+              Choose which service you want for your payment.
+            </p>
+            <div
+              class="payment-list"
+              style="display: flex; gap: 14px; flex-wrap: wrap"
+            >
+              <label
+                class="payment-option selected"
+                style="flex: 1; min-width: 220px"
+              >
+                <div class="icon-box" data-icon="card"></div>
+                <div class="grow">
+                  <strong>Credit Card</strong
+                  ><span>Visa, Mastercard &amp; more</span>
+                </div>
+                <input type="radio" name="payment" checked hidden />
+              </label>
+              <label class="payment-option" style="flex: 1; min-width: 220px">
+                <div
+                  class="icon-box"
+                  data-line-icon="cardIcon"
+                  style="color: var(--color-ink)"
+                ></div>
+                <div class="grow">
+                  <strong>Paypal</strong
+                  ><span>Fast and secure online payment</span>
+                </div>
+                <input type="radio" name="payment" hidden />
+              </label>
+            </div>
+
+            <h4
+              style="
+                font-size: 12px;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                margin: 26px 0 14px;
+                color: var(--color-ink-soft);
+              "
+            >
+              Provide your information
+            </h4>
+            <div class="form-field">
+              <label>Name on card</label
+              ><input type="text" placeholder="Name" />
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label>Card number</label
+                ><input type="text" placeholder="Card number" />
+              </div>
+              <div
+                class="form-field"
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"
+              >
+                <div>
+                  <label>Month/Year</label
+                  ><input type="text" placeholder="MM/YY" />
+                </div>
+                <div>
+                  <label>CVV</label><input type="text" placeholder="CVV" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-card">
+            <h3>Your Order</h3>
+            <div class="order-line">
+              <div class="thumb" data-icon="lamp"></div>
+              <div>
+                <strong>Mordern Black Standing Metal Light</strong
+                ><span>1 item</span>
+              </div>
+              <div class="price">$235.41</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="hanging"></div>
+              <div>
+                <strong>Mordern Black Hanging Light</strong><span>1 item</span>
+              </div>
+              <div class="price">$35.73</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="clock"></div>
+              <div>
+                <strong>Mordern Black Hanging Clock</strong><span>1 item</span>
+              </div>
+              <div class="price">$352.41</div>
+            </div>
+            <div class="summary-row" style="margin-top: 16px">
+              <span>Subtotal</span><span>$1,725.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Price</span><span>$1,725.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Discount 10%</span><span class="discount">-$125.00</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total Price</span><span>$1,600.00</span>
+            </div>
+            <button
+              class="btn btn-dark btn-block"
+              data-checkout-next
+              style="margin-top: 10px"
+            >
+              Review Your Order
+            </button>
+            <button
+              class="btn btn-outline btn-block"
+              data-checkout-goto="0"
+              style="margin-top: 10px"
+            >
+              Back
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 3: REVIEW AND CONFIRMATION -->
+      <div class="checkout-panel">
+        <div class="cart-layout">
+          <div>
+            <h3
+              style="
+                font-family: var(--font-display);
+                font-size: 20px;
+                margin-bottom: 20px;
+              "
+            >
+              Shipping Information
+            </h3>
+            <p
+              style="
+                font-size: 13px;
+                color: var(--color-ink-soft);
+                margin-bottom: 16px;
+              "
+            >
+              Please check whether you want your order.
+            </p>
+            <div class="address-card">
+              <div
+                class="icon-box"
+                data-icon="truck"
+                style="background: rgba(255, 255, 255, 0.15)"
+              ></div>
+              <div>
+                <strong>Jane Cooper</strong>
+                <span>(603) 555-0123</span><br />
+                <span>2715 Westheimer Rd, Santa Ana, Illinois 85486</span>
+              </div>
+              <span class="edit-link" data-checkout-goto="0">Edit</span>
+            </div>
+
+            <h3
+              style="
+                font-family: var(--font-display);
+                font-size: 20px;
+                margin-bottom: 16px;
+              "
+            >
+              Payment Method
+            </h3>
+            <p
+              style="
+                font-size: 13px;
+                color: var(--color-ink-soft);
+                margin-bottom: 16px;
+              "
+            >
+              Please check whether you use your payment.
+            </p>
+            <div class="payment-option selected" style="max-width: 340px">
+              <div class="icon-box" data-icon="card"></div>
+              <div class="grow">
+                <strong>Credit Card</strong><span>Visa — ending 8296</span>
+              </div>
+              <span class="edit-link" data-checkout-goto="1">Edit</span>
+            </div>
+          </div>
+
+          <div class="summary-card">
+            <h3>Your Order</h3>
+            <div class="order-line">
+              <div class="thumb" data-icon="lamp"></div>
+              <div>
+                <strong>Mordern Black Standing Metal Light</strong
+                ><span>1 item</span>
+              </div>
+              <div class="price">$235.41</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="hanging"></div>
+              <div>
+                <strong>Mordern Black Hanging Light</strong><span>1 item</span>
+              </div>
+              <div class="price">$35.73</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="clock"></div>
+              <div>
+                <strong>Mordern Black Hanging Clock</strong><span>1 item</span>
+              </div>
+              <div class="price">$352.41</div>
+            </div>
+            <div class="summary-row" style="margin-top: 16px">
+              <span>Subtotal</span><span>$1,725.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span><span>Free</span>
+            </div>
+            <div class="summary-row">
+              <span>Discount 10%</span><span class="discount">-$125.00</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total Price</span><span>$1,600.00</span>
+            </div>
+            <button
+              class="btn btn-dark btn-block"
+              data-checkout-next
+              style="margin-top: 10px"
+            >
+              Confirm My Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 4: ORDER TRACKING -->
+      <div class="checkout-panel">
+        <div class="cart-layout">
+          <div>
+            <h3
+              style="
+                font-family: var(--font-display);
+                font-size: 20px;
+                margin-bottom: 20px;
+              "
+            >
+              Shipping In
+            </h3>
+            <ul class="tracking-list">
+              <li class="done">
+                <div class="tracking-dot"></div>
+                <div>
+                  <strong
+                    >Order confirmed by Seller &amp; Furnitur system</strong
+                  ><time>Aug 21, 2026 — 08:04 PM</time>
+                </div>
+              </li>
+              <li class="done">
+                <div class="tracking-dot"></div>
+                <div>
+                  <strong>Package received on DHL New York city</strong
+                  ><time>Aug 21, 2026 — 08:04 PM</time>
+                </div>
+              </li>
+              <li class="done">
+                <div class="tracking-dot"></div>
+                <div>
+                  <strong>Package send from DHL New York city</strong
+                  ><time>Aug 21, 2026 — 08:04 PM</time>
+                </div>
+              </li>
+              <li class="done">
+                <div class="tracking-dot"></div>
+                <div>
+                  <strong>Package arrive on DHL Washington DC</strong
+                  ><time>Aug 21, 2026 — 08:04 PM</time>
+                </div>
+              </li>
+              <li>
+                <div class="tracking-dot"></div>
+                <div>
+                  <strong
+                    >Package will send to your home by our courier
+                    (James)</strong
+                  ><time>Estimated Aug 22, 2026</time>
+                </div>
+              </li>
+            </ul>
+            <p
+              style="
+                font-size: 12px;
+                color: var(--color-ink-faint);
+                margin-top: 20px;
+              "
+            >
+              Have been trouble on your package? You can let our team help you
+              on that.
+            </p>
+            <button class="btn btn-outline" style="margin-top: 10px">
+              Request Help
+            </button>
+          </div>
+
+          <div class="summary-card">
+            <h3>Your Order</h3>
+            <div class="order-line">
+              <div class="thumb" data-icon="lamp"></div>
+              <div>
+                <strong>Mordern Black Standing Metal Light</strong
+                ><span>1 item</span>
+              </div>
+              <div class="price">$235.41</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="hanging"></div>
+              <div>
+                <strong>Mordern Black Hanging Light</strong><span>1 item</span>
+              </div>
+              <div class="price">$35.73</div>
+            </div>
+            <div class="order-line">
+              <div class="thumb" data-icon="clock"></div>
+              <div>
+                <strong>Mordern Black Hanging Clock</strong><span>1 item</span>
+              </div>
+              <div class="price">$352.41</div>
+            </div>
+            <div class="summary-row" style="margin-top: 16px">
+              <span>Subtotal</span><span>$1,725.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span><span>Free</span>
+            </div>
+            <div class="summary-row">
+              <span>Discount 10%</span><span class="discount">-$125.00</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total Price</span><span>$1,600.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us" style="padding-top: 20px">
+        <div class="section-heading"><h2>Why Choose Us?</h2></div>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-icon" data-line-icon="globe"></div>
+            <h4>Global Delivery</h4>
+            <p>
+              Hassle-free shipping and seamless global connectivity, bringing
+              the world to your fingertips!
+            </p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon" data-line-icon="box"></div>
+            <h4>Free Shipping</h4>
+            <p>
+              Our free shipping service delivers your purchases straight to your
+              doorstep!
+            </p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon" data-line-icon="phone"></div>
+            <h4>24/7 Supporting</h4>
+            <p>Shop with confidence anytime, anywhere with our 24/7 support!</p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon" data-line-icon="mail"></div>
+            <h4>Daily Email</h4>
+            <p>
+              Stay up-to-date with your deliveries with daily email updates!
+            </p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon" data-line-icon="cardIcon"></div>
+            <h4>Easy Payment</h4>
+            <p>
+              Our easy payment options make your shopping experience a breeze!
+            </p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon" data-line-icon="badge"></div>
+            <h4>Monthly Voucher</h4>
+            <p>Our service rewards your loyalty with monthly vouchers!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h5>Customer Service</h5>
+            <ul>
+              <li><a href="#">Help &amp; FAQs</a></li>
+              <li><a href="#">Return &amp; Refund</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Customs and Taxes</a></li>
+              <li><a href="#">Customer's Reviews</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>Company</h5>
+            <ul>
+              <li><a href="#">About Furnitur with love</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Special Deals &amp; Offers</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>Help Center</h5>
+            <ul>
+              <li><a href="#">Order Information</a></li>
+              <li><a href="#">Shipping Options</a></li>
+              <li><a href="#">International Shipping</a></li>
+              <li><a href="#">Payment Options</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>Return &amp; Warranty</h5>
+            <ul>
+              <li><a href="#">Returns &amp; Exchange Policy</a></li>
+              <li><a href="#">Returns Center</a></li>
+              <li><a href="#">Warranty Policy</a></li>
+              <li><a href="#">Warranty Registration</a></li>
+              <li><a href="#">Warranty Repair Center</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Furnitur © Copyright 2026, Inc. All rights reserved</span>
+          <div class="social-row">
+            <a href="#">f</a><a href="#">t</a><a href="#">i</a><a href="#">p</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>
